@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Sell Ice to a Penguin in One Line".
-Entry text (revised v2): This ice is hand-chilled Antarctic glacier, colder than your igloo, and it comes with a free heated footrest so your feet stay warm while your drink stays freezing.
+Entry text (revised v2): This isn't just ice, it's the coldest glacier cube in Antarctica, and it keeps your fish fresher, your igloo cooler, and your feet warm with the free heated coaster included.
 Limit: Max 199 characters, one line. No trailing newline is written.
 """
 import os
-ENTRY = "This ice is hand-chilled Antarctic glacier, colder than your igloo, and it comes with a free heated footrest so your feet stay warm while your drink stays freezing."
+ENTRY = "This isn't just ice, it's the coldest glacier cube in Antarctica, and it keeps your fish fresher, your igloo cooler, and your feet warm with the free heated coaster included."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
